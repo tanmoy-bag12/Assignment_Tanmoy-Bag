@@ -1,0 +1,7 @@
+Image Name,Original Path,Cluster ID,Confidence Score
+person_01_0.jpg,my_dataset\person_01_0.jpg,-1,0.0
+person_01_1.jpg,my_dataset\person_01_1.jpg,-1,0.0
+person_02_0.jpg,my_dataset\person_02_0.jpg,0,0.95
+person_02_1.jpg,my_dataset\person_02_1.jpg,0,0.95
+person_03_0.jpg,my_dataset\person_03_0.jpg,1,0.95
+person_03_1.jpg,my_dataset\person_03_1.jpg,1,0.95
